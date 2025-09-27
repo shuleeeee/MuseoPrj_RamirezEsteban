@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=PrincipalMuseo
+comment0.text=\r\n\ Implementa\ un\ ejemplo\ de\ la\ l\u00F3gica\ implementada\ para\ la\ venta\ de\ boletos.\r\n\ \r\n\ @author\ Esteban\ Ram\u00EDrez\ Arrieta\r\n\ @version\ 1.0\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ M\u00E9todo\ principal\ que\ se\ ejecuta\ al\ iniciar\r\n
+numComments=2
